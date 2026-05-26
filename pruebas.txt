@@ -1,0 +1,10 @@
+http://localhost:3000
+Al ir a esta ruta nos muestra un mensaje "servidor activo" es no muestra que
+el servidor esta funcionando correctamente
+
+http://localhost:3000/saludo
+Al ir en esta ruta nos muestra un mensaje  "Hola comunidad"
+
+http://localhost:3000/mensaje/juan
+
+Al ir a esta ruta el servidor responde con un mensaje "Hola juan"
